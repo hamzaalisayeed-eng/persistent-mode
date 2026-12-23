@@ -1,0 +1,12 @@
+{
+  "name": "persistent-mode",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "description": "Persistent mode for Claude Code",
+  "plugins": [
+    {
+      "name": "persistent-mode",
+      "source": "./",
+      "description": "Keep Claude working on one agreed goal until checks prove it is done, across usage limits, crashes and reboots."
+    }
+  ]
+}

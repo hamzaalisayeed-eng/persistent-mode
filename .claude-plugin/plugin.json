@@ -1,0 +1,10 @@
+{
+  "name": "persistent-mode",
+  "version": "1.0.0",
+  "description": "Keep Claude working on one agreed goal until checks prove it is done, across usage limits, crashes and reboots.",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "homepage": "https://github.com/hamzaalisayeed-eng/persistent-mode",
+  "repository": "https://github.com/hamzaalisayeed-eng/persistent-mode",
+  "license": "MIT",
+  "keywords": ["persistent", "usage-limit", "resume", "autonomous", "long-running"]
+}
