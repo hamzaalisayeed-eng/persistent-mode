@@ -152,7 +152,7 @@ Start with `python pm.py doctor`.
 
 - A real usage limit cannot be triggered on demand. Limit handling is tested against documented and user-reported message formats and the documented event structure, not against a live limit. If one is misread, please open an issue with the message text.
 - The scheduler files are generated and checked for form, but have not been registered with a live Task Scheduler, launchd, systemd or cron.
-- Developed on Windows 11. The automated tests are set up for Windows, macOS and Linux on Python 3.9 and 3.14. They use a fake `claude`, so real runs on macOS and Linux are less proven.
+- Developed on Windows 11. The automated tests are set up for Windows, macOS and Linux on Python 3.9 and 3.14. So far they have passed on Windows only; macOS and Linux runs are pending. They use a fake `claude`, so real runs on macOS and Linux are less proven.
 - The computer must be awake to work.
 - Cost figures are Claude Code's own estimates. A run that crashes or is stopped reports none.
 - Stall detection is a heuristic. It favours stopping and asking.
