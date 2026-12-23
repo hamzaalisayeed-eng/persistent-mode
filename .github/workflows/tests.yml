@@ -5,10 +5,13 @@ on:
     paths-ignore: ["**.md"]
   pull_request:
   workflow_dispatch:
+  public:   # runs once when the repository is made public
 permissions:
   contents: read
 jobs:
   test:
+    # Private repositories use paid minutes, so there it only runs when started by hand.
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }}
     strategy:
       fail-fast: false
       matrix:
